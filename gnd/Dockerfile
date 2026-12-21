@@ -34,7 +34,7 @@ RUN --mount=target=/mnt/build-context \
     cp hdt-java-package-*/lib/hdt-*.jar $FUSEKI_HOME/run/extra && \
     rm $FUSEKI_HOME/run/extra/hdt-java-cli-*.jar
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 ENV GND_URL=https://data.dnb.de/opendata/authorities-gnd_lds.hdt.gz \
     JENA_HOME=/opt/jena \
